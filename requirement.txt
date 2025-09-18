@@ -1,0 +1,8 @@
+flask
+boto3
+pdfminer.six
+pdf2image
+pytesseract
+python-dotenv
+google-generativeai
+mangum
